@@ -43,7 +43,8 @@
 ## 仓库内容
 
 - `qiezi/pet.json`：桌宠名称、说明和 v2 配置
-- `qiezi/spritesheet.webp`：完整透明动画图集
+- Release ZIP 中的 `qiezi/spritesheet.webp`：完整透明动画图集
+- 仓库源码中的 `qiezi/parts/`：为适应上传通道而拆分的图集；安装脚本会自动合并并校验
 - `安装茄子桌宠.command`：macOS 一键安装脚本
 - `安装茄子完整出厂设置.command`：可选的 26.803.61601 阿拉丁出场补丁
 - `恢复Codex应用原始文件.command`：恢复高级安装前自动备份的应用文件
